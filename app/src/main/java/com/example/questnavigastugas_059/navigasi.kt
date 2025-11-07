@@ -32,7 +32,12 @@ fun DataApp(
                     onNextClick = { navController.navigate(Navigasi.ListPeserta.name)}
                 )
             }
-
+            composable(route = Navigasi.ListPeserta.name) {
+                ListPesertaScreen(
+                    onAddClick = { navController.navigate(Navigasi.FormPendaftaran.name)},
+                    onBackClick = { navController.popBackStack(Navigasi.Welcome.name, false)}
+                )
+            }
         }
     }
 }
