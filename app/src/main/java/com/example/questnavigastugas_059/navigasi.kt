@@ -7,6 +7,7 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.NavController
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 
 enum class Navigasi {
@@ -25,6 +26,13 @@ fun DataApp(
             navController = navController,
             startDestination = Navigasi.Welcome.name,
             modifier = Modifier.padding(innerPadding)
-        )
+        ) {
+            composable(route = Navigasi.Welcome.name) {
+                WelcomeScreen(
+                    onNextClick = { navController.navigate(Navigasi.ListPeserta.name)}
+                )
+            }
+
+        }
     }
 }
