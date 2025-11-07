@@ -77,3 +77,44 @@ fun FormPendaftaranScreen(
                 placeholder = { Text(stringResource(R.string.placeholder_nama)) },
                 enabled = false
             )
+
+            // Jenis Kelamin
+            Text(
+                text = stringResource(R.string.jenis_kelamin),
+                fontWeight = FontWeight.Bold
+            )
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                listOf(
+                    stringResource(R.string.jk_laki_laki),
+                    stringResource(R.string.jk_perempuan)
+                ).forEach { item ->
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        RadioButton(selected = false, onClick = {}, enabled = false)
+                        Text(item)
+                    }
+                }
+            }
+
+            // Status Kawin
+            Text(
+                text = stringResource(R.string.status_kawin),
+                fontWeight = FontWeight.Bold
+            )
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                listOf(
+                    stringResource(R.string.sk_lajang),
+                    stringResource(R.string.sk_janda),
+                    stringResource(R.string.sk_duda)
+                ).forEach { item ->
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        RadioButton(selected = false, onClick = {}, enabled = false)
+                        Text(item)
+                    }
+                }
+            }
