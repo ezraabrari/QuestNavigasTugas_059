@@ -38,6 +38,14 @@ fun DataApp(
                     onBackClick = { navController.popBackStack(Navigasi.Welcome.name, false)}
                 )
             }
+            composable(route = Navigasi.FormPendaftaran.name) {
+                FormPendaftaranScreen(
+                    onSubmitClick = {
+                        navController.popBackStack(Navigasi.ListPeserta.name, false)
+                    },
+                    onBackClick = { navController.popBackStack() }
+                )
+            }
         }
     }
 }
