@@ -1,5 +1,6 @@
 package com.example.questnavigastugas_059.View
 
+
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -22,15 +23,15 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.example.questnavigastugas_059.R
 
-@file:OptIn(ExperimentalMaterial3Api::class)
 
 @Composable
 fun WelcomeScreen(
     onNextclick: () -> Unit
 ) {
-    Scaffold(
-        TopBar = {
-            TopAppBar(title = { Text(stringResource(R.string.welcome_title)) })
+    Scaffold(modifier = Modifier,
+        {
+            TopAppBar(
+                title = { Text(stringResource(R.string.welcome_title)) })
         },
         content = {innerPadding ->
             Column (
