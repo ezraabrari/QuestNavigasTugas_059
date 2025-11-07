@@ -118,3 +118,29 @@ fun FormPendaftaranScreen(
                     }
                 }
             }
+
+            // Alamat
+            Text(
+                text = stringResource(R.string.alamat),
+                fontWeight = FontWeight.Bold
+            )
+            OutlinedTextField(
+                value = "",
+                onValueChange = {},
+                modifier = Modifier.fillMaxWidth(),
+                placeholder = { Text(stringResource(R.string.placeholder_alamat)) },
+                enabled = false
+            )
+
+            Spacer(modifier = Modifier.height(12.dp))
+
+            Button(
+                modifier = Modifier.fillMaxWidth(),
+                onClick = onSubmit,
+                enabled = false
+            ) {
+                Text(stringResource(id = R.string.submit))
+            }
+        }
+    }
+}
