@@ -1,5 +1,16 @@
 <resources>
     <string name="app_name">QuestNavigasTugas_059</string>
-    <string name="selamat">Selamat Datang</string>
-    <string name=""
+    <string name="welcome_title">Selamat Datang</string>
+    <string name="welcome_message">Selamat Datang di Aplikasi Pendaftaran</string>
+    <string name="start_button">Mulai Sekarang</string>
+    <string name="list_title">Daftar Peserta</string>
+    <string name="no_data">Belum ada peserta terdaftar.</string>
+    <string name="add_button">Tambah Peserta Baru</string>
+    <string name="back">Kembali</string>
+    <string name="form_title">Formulir Pendaftaran</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="jenis_kelamin">Jenis Kelamin</string>
+    <string name="status_perkawinan">Status Perkawinan</string>
+    <string name="alamat">Alamat</string>
+    <string name="submit">Submit</string>
 </resources>
