@@ -1,5 +1,4 @@
 package com.example.questnavigastugas_059
-
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
@@ -9,41 +8,52 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.questnavgasi_tugas_059.view.ListPesertaScreen
+import com.example.questnavigasitugas_067.view.FormPendaftaranScreen
+import com.example.questnavigastugas_059.View.WelcomeScreen
 
 enum class Navigasi {
     Welcome,
-    ListPeserta,
-    FormPendaftaran
+    List,
+    Form
 }
 
 @Composable
 fun DataApp(
     navController: NavHostController = rememberNavController(),
-    modifier: Modifier = Modifier
+    modifier: Modifier
 ) {
-    Scaffold { innerPadding ->
+    Scaffold { isiRuang ->
         NavHost(
             navController = navController,
             startDestination = Navigasi.Welcome.name,
-            modifier = Modifier.padding(innerPadding)
+            modifier = Modifier.padding(isiRuang)
         ) {
             composable(route = Navigasi.Welcome.name) {
                 WelcomeScreen(
-                    onNextClick = { navController.navigate(Navigasi.ListPeserta.name)}
+                    onNextClick = {
+                        navController.navigate(Navigasi.List.name)
+                    }
                 )
             }
-            composable(route = Navigasi.ListPeserta.name) {
+            composable(route = Navigasi.List.name) {
                 ListPesertaScreen(
-                    onAddClick = { navController.navigate(Navigasi.FormPendaftaran.name)},
-                    onBackClick = { navController.popBackStack(Navigasi.Welcome.name, false)}
+                    onBackClick = {
+                        navController.popBackStack()
+                    },
+                    onNextClick = {
+                        navController.navigate(Navigasi.Form.name)
+                    }
                 )
             }
-            composable(route = Navigasi.FormPendaftaran.name) {
+            composable(route = Navigasi.Form.name) {
                 FormPendaftaranScreen(
-                    onSubmitClick = {
-                        navController.popBackStack(Navigasi.ListPeserta.name, false)
+                    onBackClick = {
+                        navController.popBackStack()
                     },
-                    onBackClick = { navController.popBackStack() }
+                    onSubmit = {
+                        navController.popBackStack(Navigasi.List.name, inclusive = false)
+                    }
                 )
             }
         }

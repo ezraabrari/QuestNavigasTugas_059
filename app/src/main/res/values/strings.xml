@@ -1,16 +1,39 @@
 <resources>
     <string name="app_name">QuestNavigasTugas_059</string>
-    <string name="welcome_title">Selamat Datang</string>
-    <string name="welcome_message">Selamat Datang di Aplikasi Pendaftaran</string>
-    <string name="start_button">Mulai Sekarang</string>
-    <string name="list_title">Daftar Peserta</string>
-    <string name="no_data">Belum ada peserta terdaftar.</string>
-    <string name="add_button">Tambah Peserta Baru</string>
-    <string name="back">Kembali</string>
-    <string name="form_title">Formulir Pendaftaran</string>
+    <!-- 🏠 Halaman Welcome -->
+    <string name="welcome_title">Selamat Datang di Aplikasi Pendaftaran</string>
+    <string name="welcome_subtitle">Kelola data peserta dengan mudah dan cepat</string>
+    <string name="welcome_button">Mulai</string>
+    <string name="welcome_logo_desc">Logo Aplikasi</string>
+
+    <!-- 🧾 Form Pendaftaran -->
+    <string name="formulir_pendaftaran">Formulir Pendaftaran</string>
+    <string name="data_tidak_dapat_diubah">Data tidak dapat diubah</string>
+    <string name="belum_ada_data">Belum ada data</string>
+    <string name="label_form_title">Formulir Data Diri</string>
+
     <string name="nama_lengkap">Nama Lengkap</string>
     <string name="jenis_kelamin">Jenis Kelamin</string>
-    <string name="status_perkawinan">Status Perkawinan</string>
+    <string name="status_kawin">Status Kawin</string>
     <string name="alamat">Alamat</string>
+
+    <string name="jk_laki_laki">Laki-laki</string>
+    <string name="jk_perempuan">Perempuan</string>
+
+    <string name="sk_janda">Janda</string>
+    <string name="sk_duda">Duda</string>
+    <string name="sk_lajang">Lajang</string>
+
+    <string name="placeholder_nama">Masukkan nama lengkap</string>
+    <string name="placeholder_alamat">Masukkan alamat lengkap</string>
     <string name="submit">Submit</string>
+    <string name="kembali">Kembali</string>
+    <string name="daftar_peserta">Daftar Peserta</string>
+    <string name="nama_peserta">Mutya Az Zahrani</string>
+    <string name="jenis_kelamin_peserta">Perempuan</string>
+    <string name="status_kawin_peserta">Lajang</string>
+    <string name="alamat_peserta">Jl. Mawar No. 5, Bandung</string>
+    <string name="home">Home</string>
+    <string name="form_screen">Form</string>
+    <string name="list_screen">Daftar</string>
 </resources>
