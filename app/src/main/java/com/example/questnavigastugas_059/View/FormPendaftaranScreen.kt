@@ -64,4 +64,16 @@ fun FormPendaftaranScreen(
                 .padding(innerPadding)
                 .padding(horizontal = 20.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
+        ) { // Nama Lengkap
+            Text(
+                text = stringResource(R.string.nama_lengkap),
+                fontWeight = FontWeight.Bold
+            )
+            OutlinedTextField(
+                value = "",
+                onValueChange = {},
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true,
+                placeholder = { Text(stringResource(R.string.placeholder_nama)) },
+                enabled = false
+            )
